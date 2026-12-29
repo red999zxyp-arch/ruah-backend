@@ -1,0 +1,17 @@
+{
+  "name": "ruah-server",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "build:netlify": "node netlify/build.js",
+    "dev:netlify": "node netlify/dev.js"
+  },
+  "devDependencies": {
+    "@netlify/blobs": "^10.7.13",
+    "esbuild": "^0.28.2"
+  },
+  "dependencies": {
+    "nodemailer": "^6.10.1"
+  }
+}

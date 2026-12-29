@@ -1,0 +1,1 @@
+Backend base do ZIP antigo. NAO eh a versao publicada em 18/12. Faltam: /api/acompanhar, /api/cupom/validar, /api/me/pontos, /api/me/pontos/resgatar. Nao publicar.

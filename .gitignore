@@ -1,0 +1,11 @@
+data.json
+data.json.tmp
+SENHA-INICIAL-DONO.txt
+backups/
+uploads/
+node_modules/
+dist/
+netlify/_gen.js
+.blobs/
+chave-dados.key
+chave-netlify.key
